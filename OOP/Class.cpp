@@ -3,12 +3,13 @@
 
 using namespace std;
 
-int main(){
-        class Points{
+class Points{
         public:
             int x;
             int y;
     };
+
+int main(){
 
     vector<Points> p = {{0,1},{0,2},{0,3},{0,4},{0,5}};
 
